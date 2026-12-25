@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'com.montex.impact07'
+ compileSdk 35
+ defaultConfig { applicationId 'com.montex.impact07'; minSdk 26; targetSdk 34; versionCode 1; versionName '0.1' }
+}
